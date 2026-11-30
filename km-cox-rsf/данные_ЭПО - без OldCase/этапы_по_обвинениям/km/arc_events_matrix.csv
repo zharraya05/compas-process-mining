@@ -1,0 +1,10 @@
+src,Property,Violent,Drug,Traffic,ResistPolice,Fraud,PublicOrder,Unknown,Sex
+Property,1420,190,298,123,64,42,60,134,11
+Violent,207,936,225,153,58,33,50,125,8
+Drug,299,184,1326,185,62,35,45,134,27
+Traffic,124,141,172,478,31,15,21,68,1
+ResistPolice,72,49,58,31,58,8,11,24,2
+Fraud,38,25,25,19,7,54,2,15,1
+PublicOrder,77,40,43,20,8,3,43,18,7
+Unknown,68,71,80,37,9,6,14,61,3
+Sex,8,3,22,3,0,4,4,6,52

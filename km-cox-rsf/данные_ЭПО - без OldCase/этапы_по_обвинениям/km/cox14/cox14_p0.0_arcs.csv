@@ -1,0 +1,15 @@
+arc,p,episodes,people,events,episodes_test,events_test,features,dropped,concordance_train,c_index_test,IBS_test,IBS_KM
+Property -> Property,0.607,3933,2369,1420,1024,374,13,deg_none,0.604,0.605,0.2009,0.2152
+Drug -> Drug,0.578,3816,2240,1326,950,331,13,deg_none,0.577,0.57,0.2031,0.2119
+Violent -> Violent,0.521,4461,3410,936,1121,250,13,deg_none,0.643,0.643,0.1374,0.1502
+Traffic -> Traffic,0.455,2115,1533,478,485,109,13,deg_none,0.622,0.57,0.1492,0.1561
+Drug -> Property,0.13,3816,2240,299,950,76,13,deg_none,0.654,0.649,0.079,0.0819
+Property -> Drug,0.126,3933,2369,298,1024,71,13,deg_none,0.677,0.686,0.0687,0.0723
+Violent -> Drug,0.126,4461,3410,225,1121,53,13,deg_none,0.691,0.73,0.0413,0.0428
+Violent -> Property,0.115,4461,3410,207,1121,59,12,"deg_M2_MO3, deg_none",0.728,0.668,0.0444,0.0459
+Property -> Violent,0.081,3933,2369,190,1024,54,13,deg_none,0.677,0.671,0.0555,0.0567
+Drug -> Traffic,0.08,3816,2240,185,950,32,12,"deg_M2_MO3, deg_none",0.644,0.608,0.038,0.0383
+Drug -> Violent,0.08,3816,2240,184,950,51,13,deg_none,0.642,0.698,0.0582,0.0589
+Traffic -> Drug,0.163,2115,1533,172,485,35,13,deg_none,0.744,0.766,0.0582,0.0637
+Violent -> Traffic,0.085,4461,3410,153,1121,33,12,"deg_M2_MO3, deg_none",0.661,0.592,0.0262,0.0263
+Traffic -> Violent,0.134,2115,1533,141,485,35,13,deg_none,0.69,0.677,0.0667,0.0694

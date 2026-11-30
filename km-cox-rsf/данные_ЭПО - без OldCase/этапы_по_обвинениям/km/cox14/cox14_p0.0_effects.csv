@@ -1,0 +1,15 @@
+feature,медиана HR,"значим, ускоряет (HR>1)","значим, замедляет (HR<1)",не значим,нет в модели
+age,0.993,0,11,3,0
+male,1.111,7,0,7,0
+race_AfricanAmerican,1.108,8,0,6,0
+race_Hispanic,0.91,0,2,12,0
+race_Other,0.93,0,3,11,0
+log_event_idx,1.244,10,0,4,0
+first_custody,0.904,0,9,5,0
+deg_F1_F2,0.99,0,1,13,0
+deg_M1,0.953,6,7,1,0
+deg_M2_MO3,1.412,6,0,5,3
+deg_none,,0,0,0,14
+log_days_since_prev_release,0.913,0,10,4,0
+log_curr_dur_custody,1.003,5,2,7,0
+log_mean_prev_dur,1.026,6,0,8,0
