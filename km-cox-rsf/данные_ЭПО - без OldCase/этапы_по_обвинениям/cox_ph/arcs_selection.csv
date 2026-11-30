@@ -1,0 +1,48 @@
+arc,episodes,people,events,N_дуги,порог,проходит,< 230,dropped
+Property -> Property,4957,2984,1794,16,160,True,False,deg_none
+Drug -> Drug,4766,2808,1657,16,160,True,False,deg_none
+Violent -> Violent,5582,4243,1186,16,160,True,False,deg_none
+Traffic -> Traffic,2600,1898,587,17,170,True,False,—
+Drug -> Property,4766,2808,375,16,160,True,False,deg_none
+Property -> Drug,4957,2984,369,16,160,True,False,deg_none
+Violent -> Drug,5582,4243,278,16,160,True,False,deg_none
+Violent -> Property,5582,4243,266,16,160,True,False,deg_none
+Property -> Violent,4957,2984,244,16,160,True,False,deg_none
+Drug -> Violent,4766,2808,235,16,160,True,False,deg_none
+Drug -> Traffic,4766,2808,217,15,150,True,True,"deg_M2_MO3, deg_none"
+Traffic -> Drug,2600,1898,207,16,160,True,True,deg_none
+Violent -> Traffic,5582,4243,186,15,150,True,True,"deg_M2_MO3, deg_none"
+Property -> Unknown,4957,2984,179,16,160,True,True,deg_none
+Traffic -> Violent,2600,1898,176,16,160,True,True,deg_none
+Drug -> Unknown,4766,2808,170,16,160,True,True,deg_none
+Traffic -> Property,2600,1898,157,16,160,False,True,deg_none
+Violent -> Unknown,5582,4243,154,15,150,True,True,"deg_M2_MO3, deg_none"
+Property -> Traffic,4957,2984,147,16,160,False,True,deg_none
+Unknown -> Drug,780,671,105,10,100,True,True,"race_Hispanic, deg_F1_F2, deg_M1, deg_M2_MO3, deg_none, case_old, case_mixed"
+PublicOrder -> Property,502,406,95,12,120,False,True,"race_Hispanic, race_Other, deg_M1, deg_none, case_old"
+Unknown -> Violent,780,671,93,10,100,False,True,"race_Other, deg_F1_F2, deg_M1, deg_M2_MO3, deg_none, case_old, case_mixed"
+ResistPolice -> Property,717,616,92,14,140,False,True,"race_Other, deg_M2_MO3, deg_none"
+Traffic -> Unknown,2600,1898,87,16,160,False,True,deg_none
+Unknown -> Property,780,671,86,10,100,False,True,"race_Other, deg_F1_F2, deg_M1, deg_M2_MO3, deg_none, case_old, case_mixed"
+Unknown -> Unknown,780,671,84,11,110,False,True,"race_Other, deg_F1_F2, deg_M1, deg_M2_MO3, case_old, case_mixed"
+ResistPolice -> ResistPolice,717,616,71,13,130,False,True,"race_Other, deg_M2_MO3, deg_none, case_mixed"
+ResistPolice -> Drug,717,616,69,13,130,False,True,"race_Hispanic, race_Other, deg_F1_F2, deg_none"
+Fraud -> Fraud,487,398,69,13,130,False,True,"race_Hispanic, deg_M1, deg_M2_MO3, deg_none"
+Sex -> Sex,279,209,67,12,120,False,True,"race_Hispanic, race_Other, deg_M1, deg_none, case_mixed"
+ResistPolice -> Violent,717,616,64,13,130,False,True,"race_Hispanic, race_Other, deg_M2_MO3, deg_none"
+PublicOrder -> Drug,502,406,58,13,130,False,True,"race_Hispanic, race_Other, deg_M1, deg_none"
+PublicOrder -> PublicOrder,502,406,56,13,130,False,True,"race_Other, deg_M1, deg_none, case_mixed"
+Fraud -> Property,487,398,55,12,120,False,True,"race_Hispanic, race_Other, deg_M2_MO3, deg_none, case_old"
+PublicOrder -> Violent,502,406,52,12,120,False,True,"race_Hispanic, race_Other, deg_M1, deg_none, case_mixed"
+Unknown -> Traffic,780,671,47,9,90,False,True,"race_Hispanic, race_Other, deg_F1_F2, deg_M1, deg_M2_MO3, deg_none, case_old, case_mixed"
+ResistPolice -> Traffic,717,616,39,9,90,False,True,"male, race_Hispanic, race_Other, deg_F1_F2, deg_M2_MO3, deg_none, case_old, case_mixed"
+Fraud -> Drug,487,398,32,12,120,False,True,"race_Hispanic, race_Other, deg_M2_MO3, deg_none, case_old"
+Sex -> Drug,279,209,30,10,100,False,True,"race_Hispanic, race_Other, deg_F1_F2, deg_M1, deg_none, case_old, case_mixed"
+Fraud -> Violent,487,398,28,11,110,False,True,"race_Hispanic, race_Other, deg_M2_MO3, deg_none, case_old, case_mixed"
+ResistPolice -> Unknown,717,616,28,10,100,False,True,"male, race_Hispanic, race_Other, deg_F1_F2, deg_M2_MO3, deg_none, case_old"
+PublicOrder -> Traffic,502,406,25,10,100,False,True,"male, race_Hispanic, race_Other, deg_M1, deg_none, case_old, case_mixed"
+Fraud -> Traffic,487,398,23,10,100,False,True,"race_AfricanAmerican, race_Hispanic, race_Other, deg_F1_F2, deg_M2_MO3, deg_none, case_mixed"
+PublicOrder -> Unknown,502,406,20,9,90,False,True,"male, race_Hispanic, race_Other, deg_M1, deg_M2_MO3, deg_none, case_old, case_mixed"
+Fraud -> Unknown,487,398,18,8,80,False,True,"male, race_Hispanic, race_Other, deg_F1_F2, deg_M1, deg_M2_MO3, deg_none, case_old, case_mixed"
+Sex -> Property,279,209,11,9,90,False,True,"race_AfricanAmerican, race_Hispanic, race_Other, deg_F1_F2, deg_M1, deg_none, case_old, case_mixed"
+Sex -> Unknown,279,209,9,6,60,False,True,"male, race_AfricanAmerican, race_Hispanic, race_Other, first_custody, deg_F1_F2, deg_M1, deg_M2_MO3, deg_none, case_old, case_mixed"

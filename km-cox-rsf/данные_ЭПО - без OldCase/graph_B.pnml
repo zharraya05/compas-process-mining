@@ -1,0 +1,427 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text></text>
+    </name>
+    <page id="n0">
+      <place id="source">
+        <name>
+          <text>source</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="sink">
+        <name>
+          <text>sink</text>
+        </name>
+      </place>
+      <place id="Traffic">
+        <name>
+          <text>Traffic</text>
+        </name>
+      </place>
+      <place id="Unknown">
+        <name>
+          <text>Unknown</text>
+        </name>
+      </place>
+      <place id="Property">
+        <name>
+          <text>Property</text>
+        </name>
+      </place>
+      <place id="Drug">
+        <name>
+          <text>Drug</text>
+        </name>
+      </place>
+      <place id="Fraud">
+        <name>
+          <text>Fraud</text>
+        </name>
+      </place>
+      <place id="PublicOrder">
+        <name>
+          <text>PublicOrder</text>
+        </name>
+      </place>
+      <place id="ResistPolice">
+        <name>
+          <text>ResistPolice</text>
+        </name>
+      </place>
+      <place id="Sex">
+        <name>
+          <text>Sex</text>
+        </name>
+      </place>
+      <place id="Violent">
+        <name>
+          <text>Violent</text>
+        </name>
+      </place>
+      <transition id="Violent_1">
+        <name>
+          <text>Violent</text>
+        </name>
+      </transition>
+      <transition id="Drug_2">
+        <name>
+          <text>Drug</text>
+        </name>
+      </transition>
+      <transition id="PublicOrder_8">
+        <name>
+          <text>PublicOrder</text>
+        </name>
+      </transition>
+      <transition id="Property_20">
+        <name>
+          <text>Property</text>
+        </name>
+      </transition>
+      <transition id="Drug_47">
+        <name>
+          <text>Drug</text>
+        </name>
+      </transition>
+      <transition id="Violent_49">
+        <name>
+          <text>Violent</text>
+        </name>
+      </transition>
+      <transition id="Drug_19">
+        <name>
+          <text>Drug</text>
+        </name>
+      </transition>
+      <transition id="Traffic_4">
+        <name>
+          <text>Traffic</text>
+        </name>
+      </transition>
+      <transition id="Drug_15">
+        <name>
+          <text>Drug_15</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="aee1f4e7-0609-4fc3-87ca-14673379cc05"/>
+      </transition>
+      <transition id="Sex_18">
+        <name>
+          <text>Sex_18</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="b06a1964-dba0-4625-b681-d61431657eb7"/>
+      </transition>
+      <transition id="Violent_31">
+        <name>
+          <text>Violent</text>
+        </name>
+      </transition>
+      <transition id="Violent_35">
+        <name>
+          <text>Violent</text>
+        </name>
+      </transition>
+      <transition id="Property_39">
+        <name>
+          <text>Property</text>
+        </name>
+      </transition>
+      <transition id="ResistPolice_6">
+        <name>
+          <text>ResistPolice</text>
+        </name>
+      </transition>
+      <transition id="Unknown_9">
+        <name>
+          <text>Unknown</text>
+        </name>
+      </transition>
+      <transition id="PublicOrder_30">
+        <name>
+          <text>PublicOrder</text>
+        </name>
+      </transition>
+      <transition id="Drug_42">
+        <name>
+          <text>Drug</text>
+        </name>
+      </transition>
+      <transition id="Traffic_13">
+        <name>
+          <text>Traffic_13</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="6e650210-4ba1-460f-8556-88b37a143f6a"/>
+      </transition>
+      <transition id="Fraud_14">
+        <name>
+          <text>Fraud_14</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="da4b6b0d-c55a-4c14-99db-6061e0b35792"/>
+      </transition>
+      <transition id="ResistPolice_16">
+        <name>
+          <text>ResistPolice_16</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="67aa6899-97e7-4ba8-b111-3762e48344b9"/>
+      </transition>
+      <transition id="Traffic_24">
+        <name>
+          <text>Traffic</text>
+        </name>
+      </transition>
+      <transition id="Drug_38">
+        <name>
+          <text>Drug</text>
+        </name>
+      </transition>
+      <transition id="Violent_41">
+        <name>
+          <text>Violent</text>
+        </name>
+      </transition>
+      <transition id="Property_43">
+        <name>
+          <text>Property</text>
+        </name>
+      </transition>
+      <transition id="Traffic_44">
+        <name>
+          <text>Traffic</text>
+        </name>
+      </transition>
+      <transition id="PublicOrder_17">
+        <name>
+          <text>PublicOrder_17</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="b2d4e11f-27e1-49ed-b154-8cfa718cf3d5"/>
+      </transition>
+      <transition id="Drug_26">
+        <name>
+          <text>Drug</text>
+        </name>
+      </transition>
+      <transition id="Property_27">
+        <name>
+          <text>Property</text>
+        </name>
+      </transition>
+      <transition id="Drug_36">
+        <name>
+          <text>Drug</text>
+        </name>
+      </transition>
+      <transition id="Sex_7">
+        <name>
+          <text>Sex</text>
+        </name>
+      </transition>
+      <transition id="Violent_10">
+        <name>
+          <text>Violent_10</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="7c900494-5f1b-44d3-bbfe-5eb6cb574951"/>
+      </transition>
+      <transition id="Fraud_22">
+        <name>
+          <text>Fraud</text>
+        </name>
+      </transition>
+      <transition id="Property_23">
+        <name>
+          <text>Property</text>
+        </name>
+      </transition>
+      <transition id="Property_29">
+        <name>
+          <text>Property</text>
+        </name>
+      </transition>
+      <transition id="Drug_32">
+        <name>
+          <text>Drug</text>
+        </name>
+      </transition>
+      <transition id="Property_33">
+        <name>
+          <text>Property</text>
+        </name>
+      </transition>
+      <transition id="Unknown_11">
+        <name>
+          <text>Unknown_11</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="0768a845-6800-4772-accf-e289c7a7f699"/>
+      </transition>
+      <transition id="Property_12">
+        <name>
+          <text>Property_12</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="961cc654-ff9c-4bca-b89d-ac29b76d3d88"/>
+      </transition>
+      <transition id="Violent_25">
+        <name>
+          <text>Violent</text>
+        </name>
+      </transition>
+      <transition id="Drug_28">
+        <name>
+          <text>Drug</text>
+        </name>
+      </transition>
+      <transition id="Traffic_40">
+        <name>
+          <text>Traffic</text>
+        </name>
+      </transition>
+      <transition id="Violent_46">
+        <name>
+          <text>Violent</text>
+        </name>
+      </transition>
+      <transition id="Fraud_5">
+        <name>
+          <text>Fraud</text>
+        </name>
+      </transition>
+      <transition id="Property_3">
+        <name>
+          <text>Property</text>
+        </name>
+      </transition>
+      <transition id="Drug_21">
+        <name>
+          <text>Drug</text>
+        </name>
+      </transition>
+      <transition id="ResistPolice_34">
+        <name>
+          <text>ResistPolice</text>
+        </name>
+      </transition>
+      <transition id="Sex_37">
+        <name>
+          <text>Sex</text>
+        </name>
+      </transition>
+      <transition id="Unknown_45">
+        <name>
+          <text>Unknown</text>
+        </name>
+      </transition>
+      <transition id="Property_48">
+        <name>
+          <text>Property</text>
+        </name>
+      </transition>
+      <arc id="2543479428096" source="source" target="Unknown_9"/>
+      <arc id="2543479437312" source="ResistPolice" target="ResistPolice_16"/>
+      <arc id="2543479434240" source="Traffic_24" target="Traffic"/>
+      <arc id="2543479431168" source="Traffic" target="Property_39"/>
+      <arc id="2543479432704" source="Property_48" target="Property"/>
+      <arc id="2543479434768" source="source" target="Violent_1"/>
+      <arc id="2543479433232" source="Traffic" target="Drug_38"/>
+      <arc id="2543479438368" source="Fraud" target="Traffic_24"/>
+      <arc id="2543479425072" source="source" target="Sex_7"/>
+      <arc id="2543479426608" source="Property" target="Property_12"/>
+      <arc id="2543479432752" source="Drug_28" target="Drug"/>
+      <arc id="2543479431216" source="Unknown" target="Violent_46"/>
+      <arc id="2543479430208" source="ResistPolice_16" target="sink"/>
+      <arc id="2543479425600" source="ResistPolice" target="Property_33"/>
+      <arc id="2543479427136" source="Drug_38" target="Drug"/>
+      <arc id="2543479435344" source="Violent" target="Violent_10"/>
+      <arc id="2543479438416" source="Fraud_22" target="Fraud"/>
+      <arc id="2543479433808" source="Property" target="Drug_26"/>
+      <arc id="2543479426128" source="Drug_32" target="Drug"/>
+      <arc id="2543479432272" source="Traffic" target="Violent_41"/>
+      <arc id="2543479429200" source="Violent" target="Violent_49"/>
+      <arc id="2543479435872" source="Property_39" target="Property"/>
+      <arc id="2543479431264" source="Violent_49" target="Violent"/>
+      <arc id="2543479425648" source="ResistPolice" target="Violent_35"/>
+      <arc id="2543479436400" source="Sex_7" target="Sex"/>
+      <arc id="2543479427184" source="PublicOrder_8" target="PublicOrder"/>
+      <arc id="2543479431792" source="Traffic_40" target="Traffic"/>
+      <arc id="2543479438992" source="Violent_10" target="sink"/>
+      <arc id="2543479429776" source="Traffic" target="Traffic_13"/>
+      <arc id="2543479425168" source="Drug_15" target="sink"/>
+      <arc id="2543479432848" source="PublicOrder" target="PublicOrder_30"/>
+      <arc id="2543479436976" source="ResistPolice_34" target="ResistPolice"/>
+      <arc id="2543479423152" source="source" target="Fraud_5"/>
+      <arc id="2543479430832" source="Violent_31" target="Violent"/>
+      <arc id="2543479427760" source="Unknown" target="Drug_42"/>
+      <arc id="2543479437504" source="Fraud" target="Fraud_22"/>
+      <arc id="2543479435968" source="Violent_25" target="Violent"/>
+      <arc id="2543479439040" source="Drug_47" target="Drug"/>
+      <arc id="2543479428816" source="source" target="Traffic_4"/>
+      <arc id="2543479433424" source="Drug_19" target="Drug"/>
+      <arc id="2543479438032" source="Violent_35" target="Violent"/>
+      <arc id="2543479424736" source="Sex_18" target="sink"/>
+      <arc id="2543479430880" source="Drug_36" target="Drug"/>
+      <arc id="2543479437024" source="Unknown" target="Unknown_45"/>
+      <arc id="2543479437552" source="ResistPolice_6" target="ResistPolice"/>
+      <arc id="2543479425264" source="source" target="PublicOrder_8"/>
+      <arc id="2543479432944" source="PublicOrder" target="Drug_28"/>
+      <arc id="2543479429872" source="Property_43" target="Property"/>
+      <arc id="2543479438080" source="Drug_26" target="Drug"/>
+      <arc id="2543479433472" source="Sex" target="Drug_36"/>
+      <arc id="2543479431936" source="Violent_46" target="Violent"/>
+      <arc id="2543479435536" source="Property_3" target="Property"/>
+      <arc id="2543479432464" source="Unknown_45" target="Unknown"/>
+      <arc id="2543479436064" source="Fraud" target="Drug_21"/>
+      <arc id="2543479428384" source="Violent_41" target="Violent"/>
+      <arc id="2543479427376" source="Drug_2" target="Drug"/>
+      <arc id="2543479435056" source="source" target="ResistPolice_6"/>
+      <arc id="2543479431984" source="Property_27" target="Property"/>
+      <arc id="2543479435584" source="Drug" target="Drug_19"/>
+      <arc id="2543479423296" source="Property_23" target="Property"/>
+      <arc id="2543479429440" source="ResistPolice" target="Drug_32"/>
+      <arc id="2543479434048" source="Property_33" target="Property"/>
+      <arc id="2543479430976" source="Violent" target="Property_48"/>
+      <arc id="2543479437648" source="Property_12" target="sink"/>
+      <arc id="2543479428432" source="PublicOrder_30" target="PublicOrder"/>
+      <arc id="2543479423824" source="Drug_42" target="Drug"/>
+      <arc id="2543479434576" source="Traffic_44" target="Traffic"/>
+      <arc id="2543479438176" source="Unknown_9" target="Unknown"/>
+      <arc id="2543479424352" source="Drug" target="Drug_15"/>
+      <arc id="2543479425888" source="PublicOrder" target="PublicOrder_17"/>
+      <arc id="2543479430496" source="Sex" target="Sex_18"/>
+      <arc id="2543479423344" source="Fraud_5" target="Fraud"/>
+      <arc id="2543479435632" source="Drug_21" target="Drug"/>
+      <arc id="2543479434624" source="Violent_1" target="Violent"/>
+      <arc id="2543479430016" source="Fraud" target="Violent_25"/>
+      <arc id="2543479435152" source="Traffic_13" target="sink"/>
+      <arc id="2543479433616" source="Property_29" target="Property"/>
+      <arc id="2543479424400" source="Traffic" target="Traffic_40"/>
+      <arc id="2543479436688" source="Unknown" target="Property_43"/>
+      <arc id="2543479437216" source="Unknown" target="Unknown_11"/>
+      <arc id="2543479431072" source="Drug" target="Property_20"/>
+      <arc id="2543479432608" source="PublicOrder" target="Property_29"/>
+      <arc id="2543479426464" source="Violent" target="Drug_47"/>
+      <arc id="2543479439280" source="Unknown_11" target="sink"/>
+      <arc id="2543479425456" source="Fraud" target="Fraud_14"/>
+      <arc id="2543479436208" source="Property_20" target="Property"/>
+      <arc id="2543479437744" source="ResistPolice" target="ResistPolice_34"/>
+      <arc id="2543479433136" source="Unknown" target="Traffic_44"/>
+      <arc id="2543479427520" source="Property" target="Property_27"/>
+      <arc id="2543479438272" source="PublicOrder" target="Violent_31"/>
+      <arc id="2543479428048" source="source" target="Property_3"/>
+      <arc id="2543479434192" source="Sex" target="Sex_37"/>
+      <arc id="2543479431648" source="Fraud_14" target="sink"/>
+      <arc id="2543479439328" source="PublicOrder_17" target="sink"/>
+      <arc id="2543479433712" source="Sex_37" target="Sex"/>
+      <arc id="2543479427568" source="source" target="Drug_2"/>
+      <arc id="2543479424496" source="Traffic_4" target="Traffic"/>
+      <arc id="2543479438320" source="Fraud" target="Property_23"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="sink">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

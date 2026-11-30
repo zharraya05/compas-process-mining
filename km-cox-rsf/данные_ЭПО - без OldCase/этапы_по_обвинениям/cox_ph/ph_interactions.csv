@@ -1,0 +1,30 @@
+arc,признак,признаки,df,g,AIC log t - AIC t,gamma,W,p_Wald,LR,p_LR,подтверждено,лучшая ступенька: AIC(g) − AIC(ступ.),перелом
+Property -> Property,log_days_since_prev_release,log_days_since_prev_release,1,log t,-24.7,log_days_since_prev_release=+0.094,22.21,2.449382853212425e-06,32.8,1.023379193803212e-08,True,1(t>30): -3.0,False
+Property -> Property,log_charges_unlinked,log_charges_unlinked,1,t,2.2,log_charges_unlinked=-0.233,3.44,0.0638207486250673,3.5,0.06152898185720409,False,1(t>90): -0.1,False
+Property -> Property,log_curr_dur_custody,log_curr_dur_custody,1,log t,-2.1,log_curr_dur_custody=+0.024,6.65,0.009908527279405142,5.83,0.01575582617580915,True,1(t>30): -1.0,False
+Property -> Property,age,age,1,log t,-17.0,age=-0.008,9.39,0.002186144075910485,28.37,1.0022381291534666e-07,True,1(t>30): -10.3,False
+Property -> Property,log_mean_prev_dur,log_mean_prev_dur,1,t,1.6,log_mean_prev_dur=-0.171,15.18,9.767740829944911e-05,18.1,2.09434149698589e-05,True,1(t>90): -2.5,False
+Property -> Property,deg,"deg_F1_F2, deg_M1, deg_M2_MO3",3,log t,-7.4,"deg_F1_F2=+0.067, deg_M1=-0.249, deg_M2_MO3=-0.169",21.99,6.554391001013343e-05,33.62,2.3777771061044238e-07,True,1(t>30): -17.5,False
+Property -> Property,case,"case_old, case_mixed",2,log t,-4.0,"case_old=+0.124, case_mixed=-0.059",7.28,0.02629998491834009,7.58,0.022592670302754986,True,1(t>30): +1.4,False
+Drug -> Drug,log_curr_dur_custody,log_curr_dur_custody,1,t,0.3,log_curr_dur_custody=+0.052,3.73,0.05348856274071276,3.19,0.07401133738628782,False,1(t>180): +0.0,False
+Drug -> Drug,log_mean_prev_dur,log_mean_prev_dur,1,t,4.7,log_mean_prev_dur=-0.226,16.26,5.509458250711704e-05,20.58,5.7246505829142815e-06,True,1(t>90): -6.3,False
+Drug -> Drug,log_event_idx,log_event_idx,1,log t,-0.8,log_event_idx=-0.225,18.96,1.3352935384847071e-05,19.65,9.29888939051619e-06,True,1(t>30): -2.0,False
+Violent -> Violent,age,age,1,log t,-9.0,age=-0.008,19.16,1.2014563347862093e-05,15.63,7.699559184375755e-05,True,1(t>90): +0.0,False
+Violent -> Violent,log_curr_dur_custody,log_curr_dur_custody,1,log t,-4.5,log_curr_dur_custody=+0.037,11.94,0.0005494440853243105,9.78,0.0017626563637203367,True,1(t>90): -1.6,False
+Violent -> Violent,case,"case_old, case_mixed",2,t,4.0,"case_old=+0.112, case_mixed=-1.081",8.54,0.01395604057730205,8.0,0.018345014783010913,True,1(t>180): -2.7,False
+Violent -> Violent,race,"race_AfricanAmerican, race_Hispanic, race_Other",3,t,0.1,"race_AfricanAmerican=+0.297, race_Hispanic=+0.549, race_Other=+0.294",10.24,0.01660241667432844,10.19,0.017031402206747644,True,1(t>30): -1.7,False
+Violent -> Violent,deg,"deg_F1_F2, deg_M1, deg_M2_MO3",3,t,0.4,"deg_F1_F2=-0.017, deg_M1=-0.338, deg_M2_MO3=+0.153",9.96,0.018900397969823263,11.0,0.011728387432582617,True,1(t>90): -0.6,False
+Traffic -> Traffic,first_custody,first_custody,1,t,5.1,first_custody=+0.674,11.72,0.0006185543089218882,13.14,0.0002889271509806375,True,1(t>180): -5.3,False
+Property -> Drug,deg,"deg_F1_F2, deg_M1, deg_M2_MO3",3,log t,-2.8,"deg_F1_F2=+0.330, deg_M1=-0.071, deg_M2_MO3=-0.069",11.8,0.008114474028551576,12.56,0.005687337532720035,True,1(t>180): -1.4,False
+Violent -> Drug,first_custody,first_custody,1,log t,-4.5,first_custody=-0.261,5.67,0.017275173368651562,5.45,0.019531676725136914,True,1(t>90): +1.5,False
+Property -> Violent,log_charges_unlinked,log_charges_unlinked,1,log t,-1.1,log_charges_unlinked=-0.122,2.99,0.08371909583930635,2.3,0.12969003741700294,False,1(t>30): +4.8,True
+Drug -> Traffic,race,"race_AfricanAmerican, race_Hispanic, race_Other",3,log t,-0.7,"race_AfricanAmerican=-0.012, race_Hispanic=-0.387, race_Other=-0.490",7.45,0.05873896964635097,6.92,0.0744812968579768,False,1(t>90): +1.9,False
+Traffic -> Drug,log_days_since_prev_release,log_days_since_prev_release,1,log t,-3.3,log_days_since_prev_release=+0.137,9.03,0.0026603171120773783,6.62,0.01010889774237108,True,1(t>30): +1.0,False
+Violent -> Traffic,log_curr_dur_custody,log_curr_dur_custody,1,log t,-1.5,log_curr_dur_custody=+0.080,4.44,0.03519163558023924,4.09,0.04303806814045582,True,1(t>90): -0.8,False
+Violent -> Traffic,deg,"deg_F1_F2, deg_M1",2,t,2.1,"deg_F1_F2=+0.673, deg_M1=+0.692",5.03,0.08094091533618308,5.9,0.052418816222464734,False,1(t>180): -0.6,False
+Property -> Unknown,deg,"deg_F1_F2, deg_M1, deg_M2_MO3",3,t,0.3,"deg_F1_F2=+0.267, deg_M1=+0.222, deg_M2_MO3=-4.062",6.92,0.07452452165743978,9.91,0.019347248572613333,False,1(t>180): +2.2,False
+Property -> Unknown,first_custody,first_custody,1,log t,-0.4,first_custody=-0.357,6.22,0.012605784156481024,6.13,0.013282892054650006,True,1(t>180): +0.0,False
+Traffic -> Violent,log_curr_dur_custody,log_curr_dur_custody,1,log t,-1.4,log_curr_dur_custody=+0.158,10.84,0.000995639597701877,11.13,0.0008502635440434674,True,1(t>90): -3.4,False
+Traffic -> Violent,race,"race_AfricanAmerican, race_Hispanic, race_Other",3,t,4.0,"race_AfricanAmerican=+0.618, race_Hispanic=-2.076, race_Other=+0.844",10.31,0.016137435364850336,12.93,0.004781245747546769,True,1(t>180): -5.3,False
+Traffic -> Violent,log_days_since_prev_release,log_days_since_prev_release,1,log t,-0.9,log_days_since_prev_release=+0.086,2.46,0.11681356521916297,2.01,0.15647555681857117,False,1(t>90): +4.5,True
+Unknown -> Drug,age,age,1,log t,-2.9,age=+0.023,7.33,0.006798749972620772,5.58,0.018214485318609846,True,1(t>30): +0.1,False
